@@ -284,7 +284,8 @@
         const rect = canvas.parentElement.getBoundingClientRect();
         dpr = Math.min(window.devicePixelRatio || 1, 2);
         width = rect.width;
-        height = width < 600 ? 92 : 104;
+        // Altura adaptable: más compacta en móviles para que la franja café no domine la pantalla.
+        height = width < 480 ? 64 : (width < 768 ? 78 : 96);
 
         canvas.width = Math.floor(width * dpr);
         canvas.height = Math.floor(height * dpr);
