@@ -35,7 +35,11 @@
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="badge">Mantenimiento de áreas verdes     ·     Atención por cita</span>
+          <span class="badge">
+            <span>Mantenimiento de áreas verdes</span>
+            <span class="badge-separator" aria-hidden="true">·</span>
+            <span>Atención por cita</span>
+          </span>
           <h1>Podado profesional de césped para un jardín impecable</h1>
           <p class="hero-subtitle">
             Cuidamos el pasto de tu hogar con cortes limpios, maquinaria calibrada y atención directa. No manejamos horarios fijos al público: trabajamos exclusivamente <strong>previa cita</strong> para dedicarle el tiempo necesario a tu espacio.
@@ -221,7 +225,6 @@
           </svg>
           <span>Servicio de Podado de Césped</span>
         </div>
-        <p class="footer-note">Atención personalizada previa cita · Pago en persona al finalizar el servicio.</p>
       </div>
 
       <div class="footer-credits">
@@ -260,9 +263,9 @@
       const ctx = canvas.getContext('2d');
 
       const phrases = [
-        "Corte parejo y limpio      •      Perfilado de orillas      •      Retiro de maleza",
-        "Atención personalizada previa cita      •      Jardines siempre verdes",
-        "Cotiza fácil por WhatsApp      •      Pago en persona al terminar"
+        "Corte parejo y limpio          •          Perfilado de orillas          •          Retiro de maleza",
+        "Atención personalizada previa cita          •          Jardines siempre verdes",
+        "Cotiza fácil por WhatsApp          •          Pago en persona al terminar"
       ];
 
       let phraseIndex = 0;
@@ -281,7 +284,7 @@
         const rect = canvas.parentElement.getBoundingClientRect();
         dpr = Math.min(window.devicePixelRatio || 1, 2);
         width = rect.width;
-        height = width < 600 ? 84 : 96;
+        height = width < 600 ? 92 : 104;
 
         canvas.width = Math.floor(width * dpr);
         canvas.height = Math.floor(height * dpr);
