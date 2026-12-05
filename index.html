@@ -7,13 +7,13 @@
   <title>Servicio de Podado de Césped | Mantenimiento de Áreas Verdes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&family=Nunito:wght@600;700;800&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- 1. BARRA SUPERIOR FIJA SIEMPRE VISIBLE -->
-  <header class="navbar">
+  <header class="navbar" id="navbar">
     <div class="container navbar-inner">
       <a href="#inicio" class="brand" aria-label="Inicio - Servicio de Podado de Césped">
         <svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -21,11 +21,15 @@
           <path d="M6 26C12 20 18 14 26 6" stroke="#1B3B1E" stroke-width="2" stroke-linecap="round"/>
           <path d="M12 25C13.5 21 17 18.5 21 18" stroke="#FAFDF6" stroke-width="1.5" stroke-linecap="round"/>
         </svg>
-        <span class="brand-text">Servicio de Podado de Césped</span>
+        <span class="brand-copy">
+          <span class="brand-text">Servicio de Podado de Césped</span>
+          <span class="brand-name">Salvador Sandoval González</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#como-funciona">Cómo funciona</a>
+        <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
       </nav>
     </div>
   </header>
@@ -45,8 +49,7 @@
             Cuidamos el pasto de tu hogar con cortes limpios, maquinaria calibrada y atención directa. No manejamos horarios fijos al público: trabajamos exclusivamente <strong>previa cita</strong> para dedicarle el tiempo necesario a tu espacio.
           </p>
           <div class="hero-actions">
-            <!-- Cambia 5215500000000 por tu número real de WhatsApp -->
-            <a href="https://wa.me/8142764396?text=Hola,%20me%20gustar%C3%ADa%20cotizar%20el%20podado%20de%20mi%20c%C3%A9sped" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <a href="https://wa.me/528142764396?text=Hola,%20me%20gustar%C3%ADa%20cotizar%20el%20podado%20de%20mi%20c%C3%A9sped" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008c0 1.766.461 3.49 1.337 5.011L2 22l5.115-1.341a9.956 9.956 0 0 0 4.916 1.298h.004c5.522 0 10.008-4.486 10.008-10.008 0-2.674-1.041-5.188-2.932-7.079A9.942 9.942 0 0 0 12.031 2zm5.822 14.178c-.246.693-1.428 1.326-1.994 1.411-.513.077-1.162.109-1.876-.118-.434-.138-.99-.322-1.703-.63-2.997-1.294-4.954-4.312-5.104-4.512-.15-.2-1.219-1.622-1.219-3.094 0-1.472.771-2.196 1.045-2.495.274-.299.598-.374.797-.374.199 0 .399.002.573.01.184.009.43-.07.673.513.249.598.847 2.069.922 2.219.075.15.125.324.025.524-.1.199-.15.324-.299.499-.15.174-.314.389-.449.524-.149.149-.305.311-.131.61.174.299.774 1.277 1.662 2.069 1.142 1.018 2.105 1.334 2.404 1.483.299.15.474.125.648-.075.175-.199.748-.872.947-1.171.2-.299.399-.249.673-.15.274.1 1.744.823 2.043.972.299.15.498.224.573.349.075.125.075.723-.171 1.416z"/>
               </svg>
@@ -56,9 +59,6 @@
         </div>
 
         <div class="hero-media">
-          <!-- 📸 IMAGEN PNG DE PORTADA:
-               Crea una carpeta llamada "img" junto a tu index.html y guarda tu imagen como "portada.png"
-               (o cambia src="img/portada.png" por el nombre/ruta de tu archivo .png) -->
           <img
             src="Jardin.jpeg"
             alt="Jardín residencial con césped verde recién podado bajo la luz del sol"
@@ -75,7 +75,7 @@
       <canvas id="mowerCanvas"></canvas>
     </section>
 
-    <!-- 4. SECCIÓN DE SERVICIOS CON IMÁGENES PNG -->
+    <!-- 4. SECCIÓN DE SERVICIOS -->
     <section id="servicios" class="services section-padding">
       <div class="container">
         <div class="section-header">
@@ -88,7 +88,6 @@
           <!-- SERVICIO 1 -->
           <article class="service-card">
             <div class="card-media">
-              <!-- 📸 IMAGEN PNG SERVICIO 1: Guarda tu archivo como "img/servicio-1.png" -->
               <img
                 src="Podadora.jpeg"
                 alt="Césped residencial verde recién cortado de manera uniforme"
@@ -103,12 +102,28 @@
             </div>
           </article>
 
+          <!-- SERVICIO 3 -->
+          <article class="service-card">
+            <div class="card-media">
+              <img
+                src="patioCesped.jpeg"
+                alt="Jardín limpio tras la recolección de pasto cortado, hojas y maleza"
+                loading="lazy"
+                width="800"
+                height="500"
+              >
+            </div>
+            <div class="card-body">
+              <h3>Limpieza y Recolección de Residuos</h3>
+              <p>Al terminar de podar recogemos todo el pasto cortado, hojas y maleza generada, y lo dejamos embolsado para que tu patio quede impecable.</p>
+            </div>
+          </article>
+
           <!-- SERVICIO 2 -->
           <article class="service-card">
             <div class="card-media">
-              <!-- 📸 IMAGEN PNG SERVICIO 2: Guarda tu archivo como "img/servicio-2.png" -->
               <img
-                src="patioCesped.jpeg"
+                src="cespedCerca.jpeg"
                 alt="Sendero de jardín con bordes de césped perfectamente delineados"
                 loading="lazy"
                 width="800"
@@ -118,24 +133,6 @@
             <div class="card-body">
               <h3>Corte y Perfilado de Orillas</h3>
               <p>Delineado preciso en los límites con banquetas, guarniciones, jardineras y muros para dar un acabado limpio, simétrico y arquitectónico a todo el contorno.</p>
-            </div>
-          </article>
-
-          <!-- SERVICIO 3 -->
-          <article class="service-card">
-            <div class="card-media">
-              <!-- 📸 IMAGEN PNG SERVICIO 3: Guarda tu archivo como "img/servicio-3.png" -->
-              <img
-                src="cespedCerca.jpeg"
-                alt="Jardín amplio recuperado, libre de maleza y con pasto corto"
-                loading="lazy"
-                width="800"
-                height="500"
-              >
-            </div>
-            <div class="card-body">
-              <h3>Limpieza y Recuperación de Césped Alto</h3>
-              <p>Intervención por etapas para jardines descuidados o con pasto muy crecido. Incluye desbroce controlado, nivelación gradual y recolección del residuo vegetal.</p>
             </div>
           </article>
         </div>
@@ -182,39 +179,46 @@
       </div>
     </section>
 
-    <!-- 6. RESEÑAS DINÁMICAS -->
-    <section class="reviews section-padding" aria-label="Opiniones de clientes">
+    <!-- 6. PREGUNTAS FRECUENTES -->
+    <section id="preguntas-frecuentes" class="faq section-padding">
       <div class="container">
-        <div class="reviews-header">
-          <span class="section-kicker">Confianza vecinal</span>
-          <h2>Experiencias de vecinos atendidos</h2>
-          <div class="rating-summary" aria-label="Calificación promedio de 4.6 de 5 estrellas">
-            <div class="stars" aria-hidden="true">
-              <span>★</span><span>★</span><span>★</span><span>★</span><span class="star-half">★</span>
-            </div>
-            <span class="rating-score">4.6 de 5 estrellas</span>
-          </div>
+        <div class="section-header">
+          <span class="section-kicker">Dudas comunes</span>
+          <h2>Preguntas frecuentes</h2>
+          <p>Respuestas rápidas sobre la cotización, el clima y cómo preparamos tu cita.</p>
         </div>
 
-        <div class="carousel-wrapper">
-          <div class="carousel-disc" id="reviewCarousel" aria-live="polite">
-            <div class="review-progress-track">
-              <div class="review-progress-bar" id="reviewProgressBar"></div>
-            </div>
-            <div class="review-stage" id="reviewStage"></div>
-          </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>¿Por qué se cotiza enviando foto o medidas por WhatsApp?</summary>
+            <p>Cada jardín tiene distinta extensión, altura de pasto y nivel de detalle en orillas o maleza. Con una foto y medidas aproximadas te damos un precio exacto desde el inicio, sin sorpresas al llegar.</p>
+          </details>
 
-          <div class="carousel-controls">
-            <button type="button" class="carousel-btn" id="prevReview" aria-label="Opinión anterior">&#8592;</button>
-            <button type="button" class="btn-shuffle" id="shuffleReview">Ver otra opinión</button>
-            <button type="button" class="carousel-btn" id="nextReview" aria-label="Siguiente opinión">&#8594;</button>
-          </div>
+          <details class="faq-item">
+            <summary>¿Qué incluye el servicio al terminar el corte?</summary>
+            <p>Incluye el barrido de banquetas, pasillos y superficies pavimentadas cercanas al área podada, así como el embolsado básico del pasto cortado. Si se trata de maleza muy abundante o retiro especial, lo acordamos en la cotización.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué pasa si llueve el día de mi cita?</summary>
+            <p>Cortar el césped mojado maltrata la raíz y no deja un acabado parejo. Si hay lluvia o el terreno está muy húmedo, nos comunicamos con anticipación para reagendar tu cita al siguiente horario disponible sin ningún costo.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Necesito proporcionar herramienta o conexión eléctrica?</summary>
+            <p>No es necesario. Llevamos nuestra propia maquinaria calibrada y equipo completo para realizar el trabajo de forma autónoma.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Con cuánto tiempo de anticipación debo agendar?</summary>
+            <p>Te recomendamos escribir con 2 a 3 días de anticipación para elegir el día y horario que mejor te acomode dentro de la ruta semanal.</p>
+          </details>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 7. PIE DE PÁGINA (FOOTER) CON CRÉDITOS A GEMINI -->
+  <!-- 7. PIE DE PÁGINA (FOOTER) -->
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-top-row">
@@ -225,10 +229,6 @@
           </svg>
           <span>Servicio de Podado de Césped</span>
         </div>
-      </div>
-
-      <div class="footer-credits">
-        <span>Diseño y desarrollo web asistido por<strong>LecurationMX</strong></span>
       </div>
     </div>
   </footer>
@@ -255,6 +255,31 @@
 
   <script>
     // =========================================================
+    // 0. AJUSTE DINÁMICO DE ALTURA DEL NAVBAR EN CUALQUIER PANTALLA
+    // =========================================================
+    (function () {
+      const navbar = document.getElementById('navbar');
+      if (!navbar) return;
+
+      function syncNavHeight() {
+        const h = navbar.offsetHeight;
+        if (h > 0) {
+          document.documentElement.style.setProperty('--nav-height', h + 'px');
+        }
+      }
+
+      if ('ResizeObserver' in window) {
+        const ro = new ResizeObserver(syncNavHeight);
+        ro.observe(navbar);
+      }
+      window.addEventListener('resize', syncNavHeight);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(syncNavHeight);
+      }
+      syncNavHeight();
+    })();
+
+    // =========================================================
     // 1. ANIMACIÓN EN CANVAS: PODADORA CORTANDO Y REGENERANDO TEXTO
     // =========================================================
     (function () {
@@ -263,7 +288,7 @@
       const ctx = canvas.getContext('2d');
 
       const phrases = [
-        "Corte parejo y limpio          •          Perfilado de orillas          •          Retiro de maleza",
+        "Corte parejo y limpio          •          Perfilado de orillas          •          Recolección de residuos",
         "Atención personalizada previa cita          •          Jardines siempre verdes",
         "Cotiza fácil por WhatsApp          •          Pago en persona al terminar"
       ];
@@ -284,7 +309,6 @@
         const rect = canvas.parentElement.getBoundingClientRect();
         dpr = Math.min(window.devicePixelRatio || 1, 2);
         width = rect.width;
-        // Altura adaptable: más compacta en móviles para que la franja café no domine la pantalla.
         height = width < 480 ? 64 : (width < 768 ? 78 : 96);
 
         canvas.width = Math.floor(width * dpr);
@@ -299,7 +323,7 @@
       function getFittedFontSize(text, maxWidth) {
         let size = width < 480 ? 15 : (width < 768 ? 18 : 22);
         ctx.font = `600 ${size}px "Outfit", sans-serif`;
-        while (ctx.measureText(text).width > maxWidth && size > 11) {
+        while (ctx.measureText(text).width > maxWidth && size > 10.5) {
           size -= 0.5;
           ctx.font = `600 ${size}px "Outfit", sans-serif`;
         }
@@ -307,7 +331,7 @@
       }
 
       function buildPhrase(text, initialProgress) {
-        const maxWidth = width - 40;
+        const maxWidth = width - 32;
         const fontSize = getFittedFontSize(text, maxWidth);
         ctx.font = `600 ${fontSize}px "Outfit", sans-serif`;
 
@@ -539,7 +563,7 @@
               obs.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.2 });
+        }, { threshold: 0.15 });
 
         stepCards.forEach((card) => observer.observe(card));
       } else {
@@ -548,145 +572,7 @@
     })();
 
     // =========================================================
-    // 3. RESEÑAS DINÁMICAS CON ANIMACIÓN DE TRANSICIÓN Y PROGRESO
-    // =========================================================
-    (function () {
-      const stage = document.getElementById('reviewStage');
-      const progressBar = document.getElementById('reviewProgressBar');
-      const prevBtn = document.getElementById('prevReview');
-      const nextBtn = document.getElementById('nextReview');
-      const shuffleBtn = document.getElementById('shuffleReview');
-      if (!stage) return;
-
-      const reviewPool = [
-        {
-          stars: 5,
-          text: "El jardín estaba bastante alto después de las lluvias y lo dejaron parejito. Además barrieron toda la banqueta antes de irse y cobraron justo lo acordado.",
-          author: "Mariana G.",
-          tag: "Recuperación de césped alto",
-          time: "Hace 4 días"
-        },
-        {
-          stars: 5,
-          text: "Muy puntuales con la cita que acordamos. El perfilado en las orillas del camino de piedra quedó súper derecho y se nota que traen buena herramienta.",
-          author: "Carlos R.",
-          tag: "Corte y perfilado de orillas",
-          time: "Hace 1 semana"
-        },
-        {
-          stars: 4,
-          text: "Me gustó mucho que no piden anticipo y pagas en efectivo hasta que ves el trabajo terminado. Tuvimos que mover la cita un día por lluvia pero avisaron temprano.",
-          author: "Sofía L.",
-          tag: "Podado residencial",
-          time: "Hace 2 semanas"
-        },
-        {
-          stars: 5,
-          text: "Les mandé foto del patio por WhatsApp en la mañana y en menos de 15 minutos ya tenía presupuesto y cita para el jueves. Súper prácticos y limpios.",
-          author: "Héctor M.",
-          tag: "Podado residencial",
-          time: "Hace 2 semanas"
-        },
-        {
-          stars: 5,
-          text: "Tenía un terreno trasero lleno de maleza y pasto crecido. Hicieron dos pasadas para no maltratar el suelo y dejaron todo embolsado listo para recolección.",
-          author: "Fernanda T.",
-          tag: "Limpieza y desbroce",
-          time: "Hace 3 semanas"
-        },
-        {
-          stars: 4,
-          text: "Buen trato y trabajo cuidadoso alrededor de las plantas y los árboles frutales, no lastimaron ningún tronco con la desbrozadora.",
-          author: "Jorge V.",
-          tag: "Podado y orillado",
-          time: "Hace 1 mes"
-        },
-        {
-          stars: 5,
-          text: "Excelente detalle en las guarniciones de la entrada. El pasto agarró un color verde mucho más parejo desde que lo nivelaron.",
-          author: "Patricia D.",
-          tag: "Perfilado de orillas",
-          time: "Hace 1 mes"
-        },
-        {
-          stars: 5,
-          text: "Ideal si no quieres estar atado a contratos mensuales. Escribes cuando lo necesitas, acuerdas hora y listo.",
-          author: "Alejandro S.",
-          tag: "Podado por cita",
-          time: "Hace 1 mes"
-        }
-      ];
-
-      const shuffled = [...reviewPool].sort(() => Math.random() - 0.5);
-      const DURATION = 6500;
-      let currentIndex = 0;
-      let autoTimer;
-
-      function renderStars(count) {
-        return '★'.repeat(count) + '☆'.repeat(5 - count);
-      }
-
-      function animateProgress() {
-        if (!progressBar) return;
-        progressBar.style.transition = 'none';
-        progressBar.style.width = '0%';
-        void progressBar.offsetWidth;
-        progressBar.style.transition = `width ${DURATION}ms linear`;
-        progressBar.style.width = '100%';
-      }
-
-      function renderReview(index, direction = 'next') {
-        currentIndex = (index + shuffled.length) % shuffled.length;
-        const item = shuffled[currentIndex];
-        const animClass = direction === 'prev' ? 'slide-from-left' : 'slide-from-right';
-
-        stage.innerHTML = `
-          <article class="review-slide ${animClass}">
-            <div class="review-meta-top">
-              <span class="review-tag">${item.tag}</span>
-              <span class="review-time">${item.time}</span>
-            </div>
-            <div class="review-stars" aria-label="${item.stars} de 5 estrellas">${renderStars(item.stars)}</div>
-            <blockquote class="review-quote">“${item.text}”</blockquote>
-            <p class="review-author">${item.author}</p>
-          </article>
-        `;
-
-        animateProgress();
-      }
-
-      function resetTimer() {
-        clearInterval(autoTimer);
-        autoTimer = setInterval(() => {
-          renderReview(currentIndex + 1, 'next');
-        }, DURATION);
-      }
-
-      prevBtn.addEventListener('click', () => {
-        renderReview(currentIndex - 1, 'prev');
-        resetTimer();
-      });
-
-      nextBtn.addEventListener('click', () => {
-        renderReview(currentIndex + 1, 'next');
-        resetTimer();
-      });
-
-      shuffleBtn.addEventListener('click', () => {
-        let randomNext = Math.floor(Math.random() * shuffled.length);
-        if (randomNext === currentIndex) {
-          randomNext = (currentIndex + 1) % shuffled.length;
-        }
-        renderReview(randomNext, 'next');
-        resetTimer();
-      });
-
-      renderReview(0, 'next');
-      resetTimer();
-    })();
-
-    // =========================================================
-    // 4. WIDGET FLOTANTE DE AYUDA RÁPIDA PARA COTIZAR
+    // 3. WIDGET FLOTANTE DE AYUDA RÁPIDA PARA COTIZAR
     // =========================================================
     (function () {
       const toggleBtn = document.getElementById('toggleHelp');
